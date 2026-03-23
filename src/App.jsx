@@ -25,7 +25,7 @@ const PORTFOLIO_DATA = {
                 "Built 5 distinct role-based dashboards with React.",
                 "Deployed to Google Cloud Run with a scale-to-zero serverless architecture."
             ],
-            liveUrl: "https://lnkd.in/gd4RQhWE",
+            liveUrl: "https://banking-frontend-new.vercel.app",
             githubUrl: "https://lnkd.in/gyS7_KDu"
         },
         {
@@ -37,7 +37,7 @@ const PORTFOLIO_DATA = {
                 "Uses GPT-4o AI microservice to parse meal photos into structured data.",
                 "Strictly authenticated via Clerk and securely deployed on container environment."
             ],
-            liveUrl: "https://lnkd.in/gb5Y2tNN",
+            liveUrl: "https://www.theexpertdietitian.online",
             githubUrl: "https://lnkd.in/gGyKjF6J"
         }
     ],
