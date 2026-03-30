@@ -107,7 +107,7 @@ export default function Portfolio() {
     return (
         <div className={`min-h-screen font-sans pb-0 overflow-hidden transition-colors duration-1000 ease-in-out relative ${theme.bg} ${theme.textBase} ${isThemeInverted ? 'selection:bg-black selection:text-[#ff6b00]' : 'selection:bg-[#ff6b00] selection:text-white'}`}>
 
-            {/* --- 🌌 LIVING BACKGROUND ORBS --- */}
+
             <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
                 <motion.div
                     animate={{
@@ -384,7 +384,7 @@ export default function Portfolio() {
                                 { title: "1000+ DSA Problems Solved", desc: "Demonstrated strong grasp of complex logic and consistency across coding platforms like LeetCode and GFG. (Nov '25)" },
                                 { title: "Elite CP Batch Selection", desc: "Secured a position representing the top coders of the college for Competitive Programming at LPU." },
                                 { title: "2nd Position, Code Off Duty Web-a-thon", desc: "Engineered a high-performance web solution under tight deadlines against top competitors." },
-                                { title: "Amazon India Internship Shortlist", desc: "Successfully cleared the initial online assessment phases for an SDE role." },
+                                { title: "Walmart India Internship Shortlist", desc: "Successfully cleared the initial two  phases for an SDE role." },
                                 { title: "Specialized Training & Certifications", desc: "Completed comprehensive certifications in Agentic AI Apps and advanced system design (Programming Pathshala)." }
                             ].map((achievement, idx) => (
                                 <motion.li
